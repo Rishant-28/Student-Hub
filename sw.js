@@ -1,6 +1,6 @@
 /* Student Hub service worker: the app works offline after the first visit online.
    When you upload a new index.html, change VERSION (v5 -> v6 ...) so phones pick it up. */
-const VERSION='student-hub-v11';
+const VERSION='student-hub-v14';
 const SHELL=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png'];
 /* libraries used by PDF tools, MP3 converter and photo reader: saved on first install so they work offline too */
 const LIBS=['https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js','https://cdnjs.cloudflare.com/ajax/libs/lamejs/1.2.1/lame.min.js','https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js','https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js','https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js'];
